@@ -57,5 +57,4 @@ values:
     gpgkey: https://downloads.claude.ai/keys/claude-code.asc
     humanname: Claude Code
     name: claude-code
-    skip_if_unavailable: true
 ...
