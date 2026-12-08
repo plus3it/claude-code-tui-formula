@@ -14,8 +14,8 @@
   {%- set ns.bin_target = claude_code_tui.path.global_bin %}
   {%- set ns.bin_dir = claude_code_tui.path.global_share %}
 {%- elif claude_code_tui.install_method == 'npm' %}
-  {%- set ns.bin_target = 'C:\Program Files\nodejs\claude.cmd' %}
-  {%- set ns.bin_dir = 'C:\Program Files\nodejs' %}
+  {%- set ns.bin_target = 'C:\\Program Files\\nodejs\\claude.cmd' %}
+  {%- set ns.bin_dir = 'C:\\Program Files\\nodejs' %}
 {%- endif %}
 
 include:
