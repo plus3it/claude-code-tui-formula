@@ -14,7 +14,7 @@
 values:
   config:
     managed-settings.d/permissions.json: |-
-      {)
+      {}
     root_dir: /etc/claude-code
   install_method: script
   install_script:
