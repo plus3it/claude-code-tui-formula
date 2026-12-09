@@ -14,7 +14,7 @@
 values:
   config:
     managed-settings.d/permissions.json: |-
-      {)
+      {}
     root_dir: /etc/claude-code
   install_method: script
   install_script:
@@ -57,5 +57,4 @@ values:
     gpgkey: https://downloads.claude.ai/keys/claude-code.asc
     humanname: Claude Code
     name: claude-code
-    skip_if_unavailable: true
 ...
